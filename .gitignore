@@ -1,0 +1,20 @@
+# Build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.symvers
+*.order
+.tmp_versions/
+.*.cmd
+.cache.mk
+
+# Userspace binaries
+configurator
+filler
+reader
+reader_9bytes
+reader_output.txt
+
+# Misc
+.DS_Store
